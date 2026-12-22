@@ -2,7 +2,7 @@
 date: 2027-01-19
 slug: ucsb-python
 title: "Introduction to Data Analysis with Python"
-time: 10:00 AM - 12:30 PM PT
+time: 2:00 PM - 4:30 PM PT
 human_date: January 20, 22, & 27
 year: 2027
 location: UCSB Library
